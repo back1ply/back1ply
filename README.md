@@ -2,7 +2,6 @@
 
 **Data Analyst & Business Intelligence Developer**
 
-[![Available for Work](https://available.dev/api/badge/back1ply)](https://available.dev/back1ply)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shehab-elsaghier/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=flat&logo=google-chrome&logoColor=white)](https://mavenshowcase.com/profile/a89103c0-a051-704f-4969-5d87a6175650)
 
